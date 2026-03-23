@@ -36,7 +36,7 @@ ___
 <br>
 
 ## &#x1F4BC; Career
-**Planetarium** · 클라이언트 개발자 (2024.01 - 2025.05) · Nine Chronicle's Unity Developer<br>
+**Planetarium** · 클라이언트 개발자 (2024.01 - 2025.05) · Nine Chronicle's Unity Developer (아기유니콘)<br>
 **Com2us Corporation** · 클라이언트 개발자 (2022.03 - 2023.10) · 서울<br>
 <br>
 
